@@ -1,0 +1,11 @@
+const button=document.createElement('button');
+button.className='mobile-menu-fab';
+button.setAttribute('aria-label','Abrir menú lateral');
+button.innerHTML='<span></span><span></span><span></span>';
+const overlay=document.createElement('button');
+overlay.className='mobile-menu-overlay';
+overlay.setAttribute('aria-label','Cerrar menú lateral');
+const toggle=()=>document.body.classList.toggle('mobile-menu-open');
+button.addEventListener('click',toggle);overlay.addEventListener('click',()=>document.body.classList.remove('mobile-menu-open'));
+document.addEventListener('click',event=>{const target=event.target as HTMLElement;if(target.closest('aside nav button'))document.body.classList.remove('mobile-menu-open')});
+document.body.append(button,overlay);
