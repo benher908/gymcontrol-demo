@@ -1,0 +1,6 @@
+@media(max-width:750px){
+  body:has(.user-shell) .mobile-menu-fab,
+  body:has(.user-shell) .mobile-menu-overlay{display:none!important}
+  body:has(.user-shell) .user-header .header-actions>span{display:none}
+  body:has(.user-shell) .user-header .switch-role{display:block;padding:9px 10px;font-size:10px;white-space:nowrap}
+}
